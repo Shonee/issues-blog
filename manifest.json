@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T15:30:00.000Z",
+  "sourceRepo": "Shonee/issues-blog",
+  "site": {
+    "title": "Shonee's Blog",
+    "description": "技术笔记、系统架构与工具实践",
+    "canonicalOrigin": "https://blog.yourdomain.com"
+  },
+  "posts": [
+    {
+      "publicIssueNumber": 1,
+      "slug": "welcome-to-issues-blog",
+      "title": "基于 GitHub Issues 三仓解耦架构的个人博客",
+      "summary": "记录本博客如何通过私有 CMS 总控台、脱敏发布闸门、公开内容仓与 Astro/Next.js 一源双端实现低维护、极简阅读体验。",
+      "contentType": "post",
+      "topics": ["blog", "github"],
+      "pinned": true,
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "updatedAt": "2026-12-09T08:00:00.000Z",
+      "seriesPath": [],
+      "parentPublicIssueNumber": null,
+      "order": 1,
+      "readingTimeMinutes": 2,
+      "wordCount": 360,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/1",
+      "markdownPath": "posts/welcome-to-issues-blog.md"
+    }
+  ],
+  "seriesTree": [],
+  "pages": {}
+}

@@ -21,27 +21,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Trigger Cloudflare Pages Deploy Hook (Astro)
-        if: ${{ secrets.CF_PAGES_DEPLOY_HOOK != '' }}
         env:
           CF_PAGES_DEPLOY_HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
         run: |
+          if [ -z "$CF_PAGES_DEPLOY_HOOK" ]; then
+            echo "CF_PAGES_DEPLOY_HOOK is not configured yet, skipping Cloudflare Pages deploy trigger."
+            exit 0
+          fi
           curl -fsS -X POST "$CF_PAGES_DEPLOY_HOOK"
           echo "Triggered Cloudflare Pages Astro rebuild."
 
       - name: Trigger Vercel On-Demand ISR (Next.js)
-        if: ${{ secrets.NEXT_REVALIDATE_URL != '' && secrets.NEXT_REVALIDATE_SECRET != '' }}
         env:
           NEXT_REVALIDATE_URL: ${{ secrets.NEXT_REVALIDATE_URL }}
           NEXT_REVALIDATE_SECRET: ${{ secrets.NEXT_REVALIDATE_SECRET }}
           ISSUE_NUMBER: ${{ github.event.issue.number || '' }}
         run: |
+          if [ -z "$NEXT_REVALIDATE_URL" ] || [ -z "$NEXT_REVALIDATE_SECRET" ]; then
+            echo "NEXT_REVALIDATE_URL or NEXT_REVALIDATE_SECRET is not configured yet, skipping Vercel ISR revalidation."
+            exit 0
+          fi
           curl -fsS -X POST "$NEXT_REVALIDATE_URL" \
             -H "Content-Type: application/json" \
             -H "x-revalidate-secret: $NEXT_REVALIDATE_SECRET" \
             -d "{\"issueNumber\":\"${ISSUE_NUMBER}\",\"event\":\"${GITHUB_EVENT_NAME}\"}"
           echo "Triggered Vercel Next.js ISR revalidation."
-
-      - name: Summary when hooks not configured yet
-        if: ${{ secrets.CF_PAGES_DEPLOY_HOOK == '' && secrets.NEXT_REVALIDATE_URL == '' }}
-        run: |
-          echo "No frontend deploy/revalidate hooks configured yet. Add CF_PAGES_DEPLOY_HOOK and/or NEXT_REVALIDATE_URL in repo secrets when frontends are deployed."

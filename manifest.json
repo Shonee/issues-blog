@@ -1,32 +1,625 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T15:30:00.000Z",
+  "generatedAt": "2026-12-10T02:28:34.552Z",
   "sourceRepo": "Shonee/issues-blog",
   "site": {
     "title": "Shonee's Blog",
     "description": "技术笔记、系统架构与工具实践",
-    "canonicalOrigin": "https://blog.yourdomain.com"
+    "canonicalOrigin": "https://blog.25051700.xyz"
   },
   "posts": [
     {
-      "publicIssueNumber": 1,
-      "slug": "welcome-to-issues-blog",
-      "title": "基于 GitHub Issues 三仓解耦架构的个人博客",
-      "summary": "记录本博客如何通过私有 CMS 总控台、脱敏发布闸门、公开内容仓与 Astro/Next.js 一源双端实现低维护、极简阅读体验。",
-      "contentType": "post",
-      "topics": ["blog", "github"],
-      "pinned": true,
-      "publishedAt": "2026-12-09T08:00:00.000Z",
-      "updatedAt": "2026-12-09T08:00:00.000Z",
+      "publicIssueNumber": 21,
+      "slug": "python-handbook",
+      "title": "Python 实用手册",
+      "summary": "Python 文件操作、压缩解压、Diff 对比与日常自动化实用技巧汇总。",
+      "contentType": "hub",
+      "topics": [
+        "python"
+      ],
+      "pinned": false,
+      "publishedAt": "2026-12-09T09:22:30Z",
+      "updatedAt": "2026-12-09T09:25:35Z",
       "seriesPath": [],
       "parentPublicIssueNumber": null,
-      "order": 1,
+      "order": 40,
+      "readingTimeMinutes": 1,
+      "wordCount": 113,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/21",
+      "markdownPath": "posts/python-handbook.md"
+    },
+    {
+      "publicIssueNumber": 20,
+      "slug": "post-20",
+      "title": "VuePress",
+      "summary": "官网地址：https://vuepress.vuejs.org/zh/ 开源地址：https://github.com/vuepress/core 使用文档： 快速上手 | VuePress",
+      "contentType": "guide",
+      "topics": [
+        "blog"
+      ],
+      "pinned": false,
+      "publishedAt": "2026-03-01T03:10:25Z",
+      "updatedAt": "2026-12-09T09:25:31Z",
+      "seriesPath": [
+        "post-16"
+      ],
+      "parentPublicIssueNumber": 16,
+      "order": 80,
+      "readingTimeMinutes": 1,
+      "wordCount": 32,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/20",
+      "markdownPath": "posts/post-20.md"
+    },
+    {
+      "publicIssueNumber": 19,
+      "slug": "post-19",
+      "title": "VitePress",
+      "summary": "VitePress 是一个由 Vite 和 Vue 驱动的静态站点生成器，只需几分钟就可以将 Markdown 变成优雅的文档。 - 官网地址：https://vitepress.dev/zh/ - 开源地址：https://github.com/vuejs/vitepre...",
+      "contentType": "guide",
+      "topics": [
+        "blog"
+      ],
+      "pinned": false,
+      "publishedAt": "2026-03-01T00:21:37Z",
+      "updatedAt": "2026-12-09T09:25:29Z",
+      "seriesPath": [
+        "post-16"
+      ],
+      "parentPublicIssueNumber": 16,
+      "order": 79,
+      "readingTimeMinutes": 5,
+      "wordCount": 1710,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/19",
+      "markdownPath": "posts/post-19.md"
+    },
+    {
+      "publicIssueNumber": 18,
+      "slug": "post-18",
+      "title": "Cloudflare Workers",
+      "summary": "Cloudflare Workers 通过标准 fetch API 在全球边缘节点发送 HTTP 请求，利用 async/await 处理异步数据。它支持在函数内调用外部 API、访问地理位置数据 (request.cf)，并能通过 Workers VPC Private ...",
+      "contentType": "guide",
+      "topics": [
+        "cloudflare"
+      ],
+      "pinned": false,
+      "publishedAt": "2026-02-27T05:09:23Z",
+      "updatedAt": "2026-12-09T09:25:26Z",
+      "seriesPath": [
+        "post-14"
+      ],
+      "parentPublicIssueNumber": 14,
+      "order": 75,
+      "readingTimeMinutes": 3,
+      "wordCount": 783,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/18",
+      "markdownPath": "posts/post-18.md"
+    },
+    {
+      "publicIssueNumber": 17,
+      "slug": "post-17",
+      "title": "cloudflare使用文档",
+      "summary": "官网地址：https://www.cloudflare.com/zh-cn/ 控制台地址：https://dash.cloudflare.com/ Cloudflare Workers 的免费额度是每天 10 万次请求。对个人项目来说,这个量真的很够用了。 Cloudfla...",
+      "contentType": "guide",
+      "topics": [
+        "cloudflare"
+      ],
+      "pinned": false,
+      "publishedAt": "2026-02-27T04:54:08Z",
+      "updatedAt": "2026-12-09T09:25:25Z",
+      "seriesPath": [
+        "post-14"
+      ],
+      "parentPublicIssueNumber": 14,
+      "order": 74,
+      "readingTimeMinutes": 1,
+      "wordCount": 217,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/17",
+      "markdownPath": "posts/post-17.md"
+    },
+    {
+      "publicIssueNumber": 16,
+      "slug": "post-16",
+      "title": "博客搭建方案汇总",
+      "summary": "--- - 搭建个人博客，Docsify+Github webhook+JGit解决方案一开始博客使用的 Halo，发现问题比较多啊 - 掘金 - Flionay/yuquehalo: Yuque + Elog + Halo + GitHub Actions 语雀自动同步到...",
+      "contentType": "hub",
+      "topics": [
+        "blog"
+      ],
+      "pinned": false,
+      "publishedAt": "2026-02-26T05:43:15Z",
+      "updatedAt": "2026-12-09T09:25:21Z",
+      "seriesPath": [],
+      "parentPublicIssueNumber": null,
+      "order": 70,
+      "readingTimeMinutes": 1,
+      "wordCount": 252,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/16",
+      "markdownPath": "posts/post-16.md"
+    },
+    {
+      "publicIssueNumber": 15,
+      "slug": "post-15",
+      "title": "Cloudflare Pages 自动化部署 Github 项目",
+      "summary": "通过 Cloudflare Pages，你可以快速将 Github 上的前端静态项目免费部署到 Cloudflare 的全球 CDN 节点，享受极速加载体验。 1. 进入 Cloudflare 面板，点击按图示进入 Workers 和 Pages 面板，点击右上角 Add，...",
+      "contentType": "guide",
+      "topics": [
+        "cloudflare"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-12-09T05:09:15Z",
+      "updatedAt": "2026-12-09T09:24:58Z",
+      "seriesPath": [
+        "post-14"
+      ],
+      "parentPublicIssueNumber": 14,
+      "order": 62,
+      "readingTimeMinutes": 1,
+      "wordCount": 364,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/15",
+      "markdownPath": "posts/post-15.md"
+    },
+    {
+      "publicIssueNumber": 14,
+      "slug": "post-14",
+      "title": "CloudFlare",
+      "summary": "Sub... - cloudflare 资源汇总 — zhuima/awesome-cloudflare: ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, ope...",
+      "contentType": "hub",
+      "topics": [
+        "cloudflare"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-12-09T04:53:06Z",
+      "updatedAt": "2026-12-09T09:24:56Z",
+      "seriesPath": [],
+      "parentPublicIssueNumber": null,
+      "order": 61,
+      "readingTimeMinutes": 1,
+      "wordCount": 234,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/14",
+      "markdownPath": "posts/post-14.md"
+    },
+    {
+      "publicIssueNumber": 13,
+      "slug": "post-13",
+      "title": "Github 使用文档",
+      "summary": "本专题整理了「Github 使用文档」相关的笔记与实践文章。 - Github API — Github API - Github 文件 CDN 地址 — 使用 jsDeliver，一个可以让你将任何 GitHub 存储库变成 CDN 的服务，不仅如此 jsDelivr 还...",
+      "contentType": "hub",
+      "topics": [
+        "github"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-11-17T06:38:56Z",
+      "updatedAt": "2026-12-09T09:24:42Z",
+      "seriesPath": [],
+      "parentPublicIssueNumber": null,
+      "order": 55,
+      "readingTimeMinutes": 1,
+      "wordCount": 119,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/13",
+      "markdownPath": "posts/post-13.md"
+    },
+    {
+      "publicIssueNumber": 12,
+      "slug": "post-12",
+      "title": "Mac 环境变量管理配置",
+      "summary": "参考文档：Mac系统 .zprofile、.zshrc 和 .bashprofile 区别及作用 更改 shell 终端： 在 Mac 上将 zsh 用作默认 Shell - 官方 Apple 支持 (中国) 如果当前使用的shell是zsh就编辑 .zshrc 文件，如果...",
+      "contentType": "post",
+      "topics": [
+        "mac"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-10-27T04:48:27Z",
+      "updatedAt": "2026-12-09T09:24:04Z",
+      "seriesPath": [],
+      "parentPublicIssueNumber": null,
+      "order": 38,
       "readingTimeMinutes": 2,
-      "wordCount": 360,
+      "wordCount": 719,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/12",
+      "markdownPath": "posts/post-12.md"
+    },
+    {
+      "publicIssueNumber": 11,
+      "slug": "post-11",
+      "title": "Github Actions",
+      "summary": "- jjfreeke/MyActions: 基于Github-Action实现自动签到,同步更新https://github.com/sazs34/MyActions - Cheese-Yu/yuque-sync: 定时同步语雀文章到github仓库 - abersheer...",
+      "contentType": "guide",
+      "topics": [
+        "github"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-10-23T12:17:35Z",
+      "updatedAt": "2026-12-09T09:23:50Z",
+      "seriesPath": [
+        "post-13"
+      ],
+      "parentPublicIssueNumber": 13,
+      "order": 30,
+      "readingTimeMinutes": 2,
+      "wordCount": 383,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/11",
+      "markdownPath": "posts/post-11.md"
+    },
+    {
+      "publicIssueNumber": 10,
+      "slug": "post-10",
+      "title": "Github API 使用文档",
+      "summary": "使用 REST API 在存储库中创建、修改和删除 Base64 编码的内容。 地址：https://docs.github.com/zh/rest/repos/contents?apiVersion=2022-11-28 https://docs.github.com/e...",
+      "contentType": "guide",
+      "topics": [
+        "github"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-10-23T12:16:03Z",
+      "updatedAt": "2026-12-09T09:23:48Z",
+      "seriesPath": [
+        "post-13",
+        "post-1"
+      ],
+      "parentPublicIssueNumber": 1,
+      "order": 29,
+      "readingTimeMinutes": 1,
+      "wordCount": 306,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/10",
+      "markdownPath": "posts/post-10.md"
+    },
+    {
+      "publicIssueNumber": 9,
+      "slug": "post-9",
+      "title": "pyenv 管理多 python 版本",
+      "summary": "参考文档：为Mac 设置Python多版本开发环境 参考文档：使用pyenv管理多版本python 使用 homebrew 安装 pyenv：brew install pyenv 参考文档：解决No module named ‘lzma’报错 为了能够让系统识别的 pyen...",
+      "contentType": "post",
+      "topics": [
+        "mac",
+        "python"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-10-17T06:40:30Z",
+      "updatedAt": "2026-12-09T09:23:43Z",
+      "seriesPath": [],
+      "parentPublicIssueNumber": null,
+      "order": 27,
+      "readingTimeMinutes": 1,
+      "wordCount": 191,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/9",
+      "markdownPath": "posts/post-9.md"
+    },
+    {
+      "publicIssueNumber": 8,
+      "slug": "post-8",
+      "title": "JDK 安装使用和多版本管理",
+      "summary": "官网：https://www.oracle.com/java/technologies/downloads/ 官网下载需要登录，可以到网站找共享账号：https://bugmenot.com/view/oracle.com 国内镜像地址 + https://www.injd...",
+      "contentType": "post",
+      "topics": [
+        "java",
+        "mac"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-10-17T06:37:08Z",
+      "updatedAt": "2026-12-09T09:23:41Z",
+      "seriesPath": [],
+      "parentPublicIssueNumber": null,
+      "order": 26,
+      "readingTimeMinutes": 2,
+      "wordCount": 410,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/8",
+      "markdownPath": "posts/post-8.md"
+    },
+    {
+      "publicIssueNumber": 7,
+      "slug": "post-7",
+      "title": "Homebrew 安装使用教程（必备！）",
+      "summary": "Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn’t include with OS X. 官方的解释非常明了，Homebrew是一个包管理器，用于在Mac上...",
+      "contentType": "post",
+      "topics": [
+        "mac"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-10-17T06:31:58Z",
+      "updatedAt": "2026-12-09T09:23:39Z",
+      "seriesPath": [],
+      "parentPublicIssueNumber": null,
+      "order": 25,
+      "readingTimeMinutes": 2,
+      "wordCount": 484,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/7",
+      "markdownPath": "posts/post-7.md"
+    },
+    {
+      "publicIssueNumber": 6,
+      "slug": "post-6",
+      "title": "Github 文件 CDN 地址",
+      "summary": "使用 jsDeliver，一个可以让你将任何 GitHub 存储库变成 CDN 的服务，不仅如此 jsDelivr 还支持 NPM 和 WordPress。 格式：https://cdn.jsdelivr.net/gh/{username}/{repo}/{path} Gi...",
+      "contentType": "guide",
+      "topics": [
+        "github"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-10-08T03:17:21Z",
+      "updatedAt": "2026-12-09T09:23:27Z",
+      "seriesPath": [
+        "post-13"
+      ],
+      "parentPublicIssueNumber": 13,
+      "order": 20,
+      "readingTimeMinutes": 1,
+      "wordCount": 123,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/6",
+      "markdownPath": "posts/post-6.md"
+    },
+    {
+      "publicIssueNumber": 5,
+      "slug": "post-5",
+      "title": "Python 文件操作",
+      "summary": "1. os.listdir() 2. os.walk() 3. pathlib.Path.glob()",
+      "contentType": "guide",
+      "topics": [
+        "python"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-10-06T15:45:52Z",
+      "updatedAt": "2026-12-09T09:23:24Z",
+      "seriesPath": [
+        "python-handbook"
+      ],
+      "parentPublicIssueNumber": 21,
+      "order": 19,
+      "readingTimeMinutes": 1,
+      "wordCount": 23,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/5",
+      "markdownPath": "posts/post-5.md"
+    },
+    {
+      "publicIssueNumber": 4,
+      "slug": "post-4",
+      "title": "Python 直接操作 Github API",
+      "summary": "python 通过 github api 上传图片，实现免费的图床 | 小牛呼噜噜 使用GitHub的API实现文件上传--李渣渣（lizaza.cn）文件的上传、下载通过github token api-CSDN博客 用Python操作github api创建仓库，上传i...",
+      "contentType": "guide",
+      "topics": [
+        "github",
+        "python"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-10-06T15:37:38Z",
+      "updatedAt": "2026-12-09T09:23:21Z",
+      "seriesPath": [
+        "post-13",
+        "post-1"
+      ],
+      "parentPublicIssueNumber": 1,
+      "order": 18,
+      "readingTimeMinutes": 1,
+      "wordCount": 98,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/4",
+      "markdownPath": "posts/post-4.md"
+    },
+    {
+      "publicIssueNumber": 3,
+      "slug": "post-3",
+      "title": "Python zipfile 实现文件压缩解压",
+      "summary": "使用的是python的zipfile库，在Python 中使用 zipfile.ZipFile 对象的 write() 方法将文件添加到ZIP 归档中，需要先以写入模式 (\"w\"、\"a\" 或 \"x\") 打开 ZipFile 对象，然后调用 zipfile.write(fil...",
+      "contentType": "guide",
+      "topics": [
+        "python"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-10-06T05:35:40Z",
+      "updatedAt": "2026-12-09T09:23:16Z",
+      "seriesPath": [
+        "python-handbook"
+      ],
+      "parentPublicIssueNumber": 21,
+      "order": 16,
+      "readingTimeMinutes": 2,
+      "wordCount": 447,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/3",
+      "markdownPath": "posts/post-3.md"
+    },
+    {
+      "publicIssueNumber": 2,
+      "slug": "post-2",
+      "title": "cloudflare 资源汇总",
+      "summary": "zhuima/awesome-cloudflare: ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, ...",
+      "contentType": "guide",
+      "topics": [
+        "cloudflare"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-09-29T02:59:47Z",
+      "updatedAt": "2026-12-09T09:23:13Z",
+      "seriesPath": [
+        "post-14"
+      ],
+      "parentPublicIssueNumber": 14,
+      "order": 15,
+      "readingTimeMinutes": 2,
+      "wordCount": 563,
+      "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/2",
+      "markdownPath": "posts/post-2.md"
+    },
+    {
+      "publicIssueNumber": 1,
+      "slug": "post-1",
+      "title": "Github API",
+      "summary": "本专题整理了「Github API」相关的笔记与实践文章。 - Python 直接操作 Github API — python 通过 github api 上传图片，实现免费的图床 | 小牛呼噜噜 使用GitHub的API实现文件上传--李渣渣（lizaza.cn）文件的上...",
+      "contentType": "hub",
+      "topics": [
+        "dev",
+        "github"
+      ],
+      "pinned": false,
+      "publishedAt": "2025-09-16T15:40:38Z",
+      "updatedAt": "2026-12-09T09:22:55Z",
+      "seriesPath": [
+        "post-13"
+      ],
+      "parentPublicIssueNumber": 13,
+      "order": 6,
+      "readingTimeMinutes": 1,
+      "wordCount": 141,
       "githubIssueUrl": "https://github.com/Shonee/issues-blog/issues/1",
-      "markdownPath": "posts/welcome-to-issues-blog.md"
+      "markdownPath": "posts/post-1.md"
     }
   ],
-  "seriesTree": [],
+  "seriesTree": [
+    {
+      "issueNumber": 21,
+      "slug": "python-handbook",
+      "title": "Python 实用手册",
+      "summary": "Python 文件操作、压缩解压、Diff 对比与日常自动化实用技巧汇总。",
+      "contentType": "hub",
+      "order": 40,
+      "children": [
+        {
+          "issueNumber": 3,
+          "slug": "post-3",
+          "title": "Python zipfile 实现文件压缩解压",
+          "summary": "使用的是python的zipfile库，在Python 中使用 zipfile.ZipFile 对象的 write() 方法将文件添加到ZIP 归档中，需要先以写入模式 (\"w\"、\"a\" 或 \"x\") 打开 ZipFile 对象，然后调用 zipfile.write(fil...",
+          "contentType": "guide",
+          "order": 16,
+          "children": []
+        },
+        {
+          "issueNumber": 5,
+          "slug": "post-5",
+          "title": "Python 文件操作",
+          "summary": "1. os.listdir() 2. os.walk() 3. pathlib.Path.glob()",
+          "contentType": "guide",
+          "order": 19,
+          "children": []
+        }
+      ]
+    },
+    {
+      "issueNumber": 13,
+      "slug": "post-13",
+      "title": "Github 使用文档",
+      "summary": "本专题整理了「Github 使用文档」相关的笔记与实践文章。 - Github API — Github API - Github 文件 CDN 地址 — 使用 jsDeliver，一个可以让你将任何 GitHub 存储库变成 CDN 的服务，不仅如此 jsDelivr 还...",
+      "contentType": "hub",
+      "order": 55,
+      "children": [
+        {
+          "issueNumber": 1,
+          "slug": "post-1",
+          "title": "Github API",
+          "summary": "本专题整理了「Github API」相关的笔记与实践文章。 - Python 直接操作 Github API — python 通过 github api 上传图片，实现免费的图床 | 小牛呼噜噜 使用GitHub的API实现文件上传--李渣渣（lizaza.cn）文件的上...",
+          "contentType": "hub",
+          "order": 6,
+          "children": [
+            {
+              "issueNumber": 4,
+              "slug": "post-4",
+              "title": "Python 直接操作 Github API",
+              "summary": "python 通过 github api 上传图片，实现免费的图床 | 小牛呼噜噜 使用GitHub的API实现文件上传--李渣渣（lizaza.cn）文件的上传、下载通过github token api-CSDN博客 用Python操作github api创建仓库，上传i...",
+              "contentType": "guide",
+              "order": 18,
+              "children": []
+            },
+            {
+              "issueNumber": 10,
+              "slug": "post-10",
+              "title": "Github API 使用文档",
+              "summary": "使用 REST API 在存储库中创建、修改和删除 Base64 编码的内容。 地址：https://docs.github.com/zh/rest/repos/contents?apiVersion=2022-11-28 https://docs.github.com/e...",
+              "contentType": "guide",
+              "order": 29,
+              "children": []
+            }
+          ]
+        },
+        {
+          "issueNumber": 6,
+          "slug": "post-6",
+          "title": "Github 文件 CDN 地址",
+          "summary": "使用 jsDeliver，一个可以让你将任何 GitHub 存储库变成 CDN 的服务，不仅如此 jsDelivr 还支持 NPM 和 WordPress。 格式：https://cdn.jsdelivr.net/gh/{username}/{repo}/{path} Gi...",
+          "contentType": "guide",
+          "order": 20,
+          "children": []
+        },
+        {
+          "issueNumber": 11,
+          "slug": "post-11",
+          "title": "Github Actions",
+          "summary": "- jjfreeke/MyActions: 基于Github-Action实现自动签到,同步更新https://github.com/sazs34/MyActions - Cheese-Yu/yuque-sync: 定时同步语雀文章到github仓库 - abersheer...",
+          "contentType": "guide",
+          "order": 30,
+          "children": []
+        }
+      ]
+    },
+    {
+      "issueNumber": 14,
+      "slug": "post-14",
+      "title": "CloudFlare",
+      "summary": "Sub... - cloudflare 资源汇总 — zhuima/awesome-cloudflare: ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, ope...",
+      "contentType": "hub",
+      "order": 61,
+      "children": [
+        {
+          "issueNumber": 2,
+          "slug": "post-2",
+          "title": "cloudflare 资源汇总",
+          "summary": "zhuima/awesome-cloudflare: ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, ...",
+          "contentType": "guide",
+          "order": 15,
+          "children": []
+        },
+        {
+          "issueNumber": 15,
+          "slug": "post-15",
+          "title": "Cloudflare Pages 自动化部署 Github 项目",
+          "summary": "通过 Cloudflare Pages，你可以快速将 Github 上的前端静态项目免费部署到 Cloudflare 的全球 CDN 节点，享受极速加载体验。 1. 进入 Cloudflare 面板，点击按图示进入 Workers 和 Pages 面板，点击右上角 Add，...",
+          "contentType": "guide",
+          "order": 62,
+          "children": []
+        },
+        {
+          "issueNumber": 17,
+          "slug": "post-17",
+          "title": "cloudflare使用文档",
+          "summary": "官网地址：https://www.cloudflare.com/zh-cn/ 控制台地址：https://dash.cloudflare.com/ Cloudflare Workers 的免费额度是每天 10 万次请求。对个人项目来说,这个量真的很够用了。 Cloudfla...",
+          "contentType": "guide",
+          "order": 74,
+          "children": []
+        },
+        {
+          "issueNumber": 18,
+          "slug": "post-18",
+          "title": "Cloudflare Workers",
+          "summary": "Cloudflare Workers 通过标准 fetch API 在全球边缘节点发送 HTTP 请求，利用 async/await 处理异步数据。它支持在函数内调用外部 API、访问地理位置数据 (request.cf)，并能通过 Workers VPC Private ...",
+          "contentType": "guide",
+          "order": 75,
+          "children": []
+        }
+      ]
+    },
+    {
+      "issueNumber": 16,
+      "slug": "post-16",
+      "title": "博客搭建方案汇总",
+      "summary": "--- - 搭建个人博客，Docsify+Github webhook+JGit解决方案一开始博客使用的 Halo，发现问题比较多啊 - 掘金 - Flionay/yuquehalo: Yuque + Elog + Halo + GitHub Actions 语雀自动同步到...",
+      "contentType": "hub",
+      "order": 70,
+      "children": [
+        {
+          "issueNumber": 19,
+          "slug": "post-19",
+          "title": "VitePress",
+          "summary": "VitePress 是一个由 Vite 和 Vue 驱动的静态站点生成器，只需几分钟就可以将 Markdown 变成优雅的文档。 - 官网地址：https://vitepress.dev/zh/ - 开源地址：https://github.com/vuejs/vitepre...",
+          "contentType": "guide",
+          "order": 79,
+          "children": []
+        },
+        {
+          "issueNumber": 20,
+          "slug": "post-20",
+          "title": "VuePress",
+          "summary": "官网地址：https://vuepress.vuejs.org/zh/ 开源地址：https://github.com/vuepress/core 使用文档： 快速上手 | VuePress",
+          "contentType": "guide",
+          "order": 80,
+          "children": []
+        }
+      ]
+    }
+  ],
   "pages": {}
 }

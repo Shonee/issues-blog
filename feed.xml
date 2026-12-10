@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Shonee&apos;s Blog</title>
+    <link>https://blog.25051700.xyz</link>
+    <description>技术笔记、系统架构与工具实践</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 10 Dec 2026 02:28:34 GMT</lastBuildDate>
+    <atom:link href="https://blog.25051700.xyz/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>VuePress</title>
+      <link>https://blog.25051700.xyz/guides/post-16/post-20</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/post-16/post-20</guid>
+      <pubDate>Sun, 01 Mar 2026 03:10:25 GMT</pubDate>
+      <description>官网地址：https://vuepress.vuejs.org/zh/ 开源地址：https://github.com/vuepress/core 使用文档： 快速上手 | VuePress</description>
+    </item>
+    <item>
+      <title>VitePress</title>
+      <link>https://blog.25051700.xyz/guides/post-16/post-19</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/post-16/post-19</guid>
+      <pubDate>Sun, 01 Mar 2026 00:21:37 GMT</pubDate>
+      <description>VitePress 是一个由 Vite 和 Vue 驱动的静态站点生成器，只需几分钟就可以将 Markdown 变成优雅的文档。 - 官网地址：https://vitepress.dev/zh/ - 开源地址：https://github.com/vuejs/vitepre...</description>
+    </item>
+    <item>
+      <title>Cloudflare Workers</title>
+      <link>https://blog.25051700.xyz/guides/post-14/post-18</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/post-14/post-18</guid>
+      <pubDate>Fri, 27 Feb 2026 05:09:23 GMT</pubDate>
+      <description>Cloudflare Workers 通过标准 fetch API 在全球边缘节点发送 HTTP 请求，利用 async/await 处理异步数据。它支持在函数内调用外部 API、访问地理位置数据 (request.cf)，并能通过 Workers VPC Private ...</description>
+    </item>
+    <item>
+      <title>cloudflare使用文档</title>
+      <link>https://blog.25051700.xyz/guides/post-14/post-17</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/post-14/post-17</guid>
+      <pubDate>Fri, 27 Feb 2026 04:54:08 GMT</pubDate>
+      <description>官网地址：https://www.cloudflare.com/zh-cn/ 控制台地址：https://dash.cloudflare.com/ Cloudflare Workers 的免费额度是每天 10 万次请求。对个人项目来说,这个量真的很够用了。 Cloudfla...</description>
+    </item>
+    <item>
+      <title>Cloudflare Pages 自动化部署 Github 项目</title>
+      <link>https://blog.25051700.xyz/guides/post-14/post-15</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/post-14/post-15</guid>
+      <pubDate>Tue, 09 Dec 2025 05:09:15 GMT</pubDate>
+      <description>通过 Cloudflare Pages，你可以快速将 Github 上的前端静态项目免费部署到 Cloudflare 的全球 CDN 节点，享受极速加载体验。 1. 进入 Cloudflare 面板，点击按图示进入 Workers 和 Pages 面板，点击右上角 Add，...</description>
+    </item>
+    <item>
+      <title>Mac 环境变量管理配置</title>
+      <link>https://blog.25051700.xyz/blog/post-12</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/blog/post-12</guid>
+      <pubDate>Mon, 27 Oct 2025 04:48:27 GMT</pubDate>
+      <description>参考文档：Mac系统 .zprofile、.zshrc 和 .bashprofile 区别及作用 更改 shell 终端： 在 Mac 上将 zsh 用作默认 Shell - 官方 Apple 支持 (中国) 如果当前使用的shell是zsh就编辑 .zshrc 文件，如果...</description>
+    </item>
+    <item>
+      <title>Github Actions</title>
+      <link>https://blog.25051700.xyz/guides/post-13/post-11</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/post-13/post-11</guid>
+      <pubDate>Thu, 23 Oct 2025 12:17:35 GMT</pubDate>
+      <description>- jjfreeke/MyActions: 基于Github-Action实现自动签到,同步更新https://github.com/sazs34/MyActions - Cheese-Yu/yuque-sync: 定时同步语雀文章到github仓库 - abersheer...</description>
+    </item>
+    <item>
+      <title>Github API 使用文档</title>
+      <link>https://blog.25051700.xyz/guides/post-13/post-1/post-10</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/post-13/post-1/post-10</guid>
+      <pubDate>Thu, 23 Oct 2025 12:16:03 GMT</pubDate>
+      <description>使用 REST API 在存储库中创建、修改和删除 Base64 编码的内容。 地址：https://docs.github.com/zh/rest/repos/contents?apiVersion=2022-11-28 https://docs.github.com/e...</description>
+    </item>
+    <item>
+      <title>pyenv 管理多 python 版本</title>
+      <link>https://blog.25051700.xyz/blog/post-9</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/blog/post-9</guid>
+      <pubDate>Fri, 17 Oct 2025 06:40:30 GMT</pubDate>
+      <description>参考文档：为Mac 设置Python多版本开发环境 参考文档：使用pyenv管理多版本python 使用 homebrew 安装 pyenv：brew install pyenv 参考文档：解决No module named ‘lzma’报错 为了能够让系统识别的 pyen...</description>
+    </item>
+    <item>
+      <title>JDK 安装使用和多版本管理</title>
+      <link>https://blog.25051700.xyz/blog/post-8</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/blog/post-8</guid>
+      <pubDate>Fri, 17 Oct 2025 06:37:08 GMT</pubDate>
+      <description>官网：https://www.oracle.com/java/technologies/downloads/ 官网下载需要登录，可以到网站找共享账号：https://bugmenot.com/view/oracle.com 国内镜像地址 + https://www.injd...</description>
+    </item>
+    <item>
+      <title>Homebrew 安装使用教程（必备！）</title>
+      <link>https://blog.25051700.xyz/blog/post-7</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/blog/post-7</guid>
+      <pubDate>Fri, 17 Oct 2025 06:31:58 GMT</pubDate>
+      <description>Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn’t include with OS X. 官方的解释非常明了，Homebrew是一个包管理器，用于在Mac上...</description>
+    </item>
+    <item>
+      <title>Github 文件 CDN 地址</title>
+      <link>https://blog.25051700.xyz/guides/post-13/post-6</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/post-13/post-6</guid>
+      <pubDate>Wed, 08 Oct 2025 03:17:21 GMT</pubDate>
+      <description>使用 jsDeliver，一个可以让你将任何 GitHub 存储库变成 CDN 的服务，不仅如此 jsDelivr 还支持 NPM 和 WordPress。 格式：https://cdn.jsdelivr.net/gh/{username}/{repo}/{path} Gi...</description>
+    </item>
+    <item>
+      <title>Python 文件操作</title>
+      <link>https://blog.25051700.xyz/guides/python-handbook/post-5</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/python-handbook/post-5</guid>
+      <pubDate>Mon, 06 Oct 2025 15:45:52 GMT</pubDate>
+      <description>1. os.listdir() 2. os.walk() 3. pathlib.Path.glob()</description>
+    </item>
+    <item>
+      <title>Python 直接操作 Github API</title>
+      <link>https://blog.25051700.xyz/guides/post-13/post-1/post-4</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/post-13/post-1/post-4</guid>
+      <pubDate>Mon, 06 Oct 2025 15:37:38 GMT</pubDate>
+      <description>python 通过 github api 上传图片，实现免费的图床 | 小牛呼噜噜 使用GitHub的API实现文件上传--李渣渣（lizaza.cn）文件的上传、下载通过github token api-CSDN博客 用Python操作github api创建仓库，上传i...</description>
+    </item>
+    <item>
+      <title>Python zipfile 实现文件压缩解压</title>
+      <link>https://blog.25051700.xyz/guides/python-handbook/post-3</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/python-handbook/post-3</guid>
+      <pubDate>Mon, 06 Oct 2025 05:35:40 GMT</pubDate>
+      <description>使用的是python的zipfile库，在Python 中使用 zipfile.ZipFile 对象的 write() 方法将文件添加到ZIP 归档中，需要先以写入模式 (&quot;w&quot;、&quot;a&quot; 或 &quot;x&quot;) 打开 ZipFile 对象，然后调用 zipfile.write(fil...</description>
+    </item>
+    <item>
+      <title>cloudflare 资源汇总</title>
+      <link>https://blog.25051700.xyz/guides/post-14/post-2</link>
+      <guid isPermaLink="true">https://blog.25051700.xyz/guides/post-14/post-2</guid>
+      <pubDate>Mon, 29 Sep 2025 02:59:47 GMT</pubDate>
+      <description>zhuima/awesome-cloudflare: ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, ...</description>
+    </item>
+  </channel>
+</rss>

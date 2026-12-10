@@ -7,7 +7,7 @@ contentType: "post"
 topics: ["mac"]
 pinned: false
 publishedAt: "2025-10-27T04:48:27Z"
-updatedAt: "2026-12-09T09:24:04Z"
+updatedAt: "2026-12-10T02:27:55Z"
 githubIssueUrl: "https://github.com/Shonee/issues-blog/issues/12"
 ---
 

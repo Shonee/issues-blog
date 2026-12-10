@@ -7,7 +7,7 @@ contentType: "hub"
 topics: ["github"]
 pinned: false
 publishedAt: "2025-11-17T06:38:56Z"
-updatedAt: "2026-12-09T09:24:42Z"
+updatedAt: "2026-12-10T02:27:56Z"
 githubIssueUrl: "https://github.com/Shonee/issues-blog/issues/13"
 ---
 

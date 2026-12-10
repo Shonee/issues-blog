@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T02:28:34.552Z",
+  "generatedAt": "2026-12-10T08:40:33.252Z",
   "sourceRepo": "Shonee/issues-blog",
   "site": {
     "title": "Shonee's Blog",
@@ -19,7 +19,7 @@
       ],
       "pinned": false,
       "publishedAt": "2026-12-09T09:22:30Z",
-      "updatedAt": "2026-12-09T09:25:35Z",
+      "updatedAt": "2026-12-10T02:28:06Z",
       "seriesPath": [],
       "parentPublicIssueNumber": null,
       "order": 40,
@@ -39,7 +39,7 @@
       ],
       "pinned": false,
       "publishedAt": "2026-03-01T03:10:25Z",
-      "updatedAt": "2026-12-09T09:25:31Z",
+      "updatedAt": "2026-12-10T02:28:05Z",
       "seriesPath": [
         "post-16"
       ],
@@ -61,7 +61,7 @@
       ],
       "pinned": false,
       "publishedAt": "2026-03-01T00:21:37Z",
-      "updatedAt": "2026-12-09T09:25:29Z",
+      "updatedAt": "2026-12-10T02:28:04Z",
       "seriesPath": [
         "post-16"
       ],
@@ -83,7 +83,7 @@
       ],
       "pinned": false,
       "publishedAt": "2026-02-27T05:09:23Z",
-      "updatedAt": "2026-12-09T09:25:26Z",
+      "updatedAt": "2026-12-10T02:28:02Z",
       "seriesPath": [
         "post-14"
       ],
@@ -105,7 +105,7 @@
       ],
       "pinned": false,
       "publishedAt": "2026-02-27T04:54:08Z",
-      "updatedAt": "2026-12-09T09:25:25Z",
+      "updatedAt": "2026-12-10T02:28:01Z",
       "seriesPath": [
         "post-14"
       ],
@@ -127,7 +127,7 @@
       ],
       "pinned": false,
       "publishedAt": "2026-02-26T05:43:15Z",
-      "updatedAt": "2026-12-09T09:25:21Z",
+      "updatedAt": "2026-12-10T02:28:00Z",
       "seriesPath": [],
       "parentPublicIssueNumber": null,
       "order": 70,
@@ -147,7 +147,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-12-09T05:09:15Z",
-      "updatedAt": "2026-12-09T09:24:58Z",
+      "updatedAt": "2026-12-10T02:27:59Z",
       "seriesPath": [
         "post-14"
       ],
@@ -169,7 +169,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-12-09T04:53:06Z",
-      "updatedAt": "2026-12-09T09:24:56Z",
+      "updatedAt": "2026-12-10T02:27:57Z",
       "seriesPath": [],
       "parentPublicIssueNumber": null,
       "order": 61,
@@ -189,7 +189,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-11-17T06:38:56Z",
-      "updatedAt": "2026-12-09T09:24:42Z",
+      "updatedAt": "2026-12-10T02:27:56Z",
       "seriesPath": [],
       "parentPublicIssueNumber": null,
       "order": 55,
@@ -209,7 +209,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-10-27T04:48:27Z",
-      "updatedAt": "2026-12-09T09:24:04Z",
+      "updatedAt": "2026-12-10T02:27:55Z",
       "seriesPath": [],
       "parentPublicIssueNumber": null,
       "order": 38,
@@ -229,7 +229,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-10-23T12:17:35Z",
-      "updatedAt": "2026-12-09T09:23:50Z",
+      "updatedAt": "2026-12-10T02:27:54Z",
       "seriesPath": [
         "post-13"
       ],
@@ -251,7 +251,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-10-23T12:16:03Z",
-      "updatedAt": "2026-12-09T09:23:48Z",
+      "updatedAt": "2026-12-10T02:27:52Z",
       "seriesPath": [
         "post-13",
         "post-1"
@@ -275,7 +275,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-10-17T06:40:30Z",
-      "updatedAt": "2026-12-09T09:23:43Z",
+      "updatedAt": "2026-12-10T02:27:51Z",
       "seriesPath": [],
       "parentPublicIssueNumber": null,
       "order": 27,
@@ -296,7 +296,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-10-17T06:37:08Z",
-      "updatedAt": "2026-12-09T09:23:41Z",
+      "updatedAt": "2026-12-10T02:27:50Z",
       "seriesPath": [],
       "parentPublicIssueNumber": null,
       "order": 26,
@@ -316,7 +316,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-10-17T06:31:58Z",
-      "updatedAt": "2026-12-09T09:23:39Z",
+      "updatedAt": "2026-12-10T02:27:49Z",
       "seriesPath": [],
       "parentPublicIssueNumber": null,
       "order": 25,
@@ -336,7 +336,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-10-08T03:17:21Z",
-      "updatedAt": "2026-12-09T09:23:27Z",
+      "updatedAt": "2026-12-10T02:27:47Z",
       "seriesPath": [
         "post-13"
       ],
@@ -358,7 +358,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-10-06T15:45:52Z",
-      "updatedAt": "2026-12-09T09:23:24Z",
+      "updatedAt": "2026-12-10T02:27:46Z",
       "seriesPath": [
         "python-handbook"
       ],
@@ -381,7 +381,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-10-06T15:37:38Z",
-      "updatedAt": "2026-12-09T09:23:21Z",
+      "updatedAt": "2026-12-10T02:27:45Z",
       "seriesPath": [
         "post-13",
         "post-1"
@@ -404,7 +404,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-10-06T05:35:40Z",
-      "updatedAt": "2026-12-09T09:23:16Z",
+      "updatedAt": "2026-12-10T02:27:44Z",
       "seriesPath": [
         "python-handbook"
       ],
@@ -426,7 +426,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-09-29T02:59:47Z",
-      "updatedAt": "2026-12-09T09:23:13Z",
+      "updatedAt": "2026-12-10T02:27:43Z",
       "seriesPath": [
         "post-14"
       ],
@@ -449,7 +449,7 @@
       ],
       "pinned": false,
       "publishedAt": "2025-09-16T15:40:38Z",
-      "updatedAt": "2026-12-09T09:22:55Z",
+      "updatedAt": "2026-12-10T02:27:42Z",
       "seriesPath": [
         "post-13"
       ],

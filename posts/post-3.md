@@ -7,7 +7,7 @@ contentType: "guide"
 topics: ["python"]
 pinned: false
 publishedAt: "2025-10-06T05:35:40Z"
-updatedAt: "2026-12-09T09:23:16Z"
+updatedAt: "2026-12-10T02:27:44Z"
 seriesPath: ["python-handbook"]
 parentIssueNumber: 21
 githubIssueUrl: "https://github.com/Shonee/issues-blog/issues/3"

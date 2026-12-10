@@ -7,7 +7,7 @@ contentType: "guide"
 topics: ["cloudflare"]
 pinned: false
 publishedAt: "2025-12-09T05:09:15Z"
-updatedAt: "2026-12-09T09:24:58Z"
+updatedAt: "2026-12-10T02:27:59Z"
 seriesPath: ["post-14"]
 parentIssueNumber: 14
 githubIssueUrl: "https://github.com/Shonee/issues-blog/issues/15"

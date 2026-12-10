@@ -7,7 +7,7 @@ contentType: "guide"
 topics: ["github","python"]
 pinned: false
 publishedAt: "2025-10-06T15:37:38Z"
-updatedAt: "2026-12-09T09:23:21Z"
+updatedAt: "2026-12-10T02:27:45Z"
 seriesPath: ["post-13","post-1"]
 parentIssueNumber: 1
 githubIssueUrl: "https://github.com/Shonee/issues-blog/issues/4"

@@ -7,7 +7,7 @@ contentType: "hub"
 topics: ["python"]
 pinned: false
 publishedAt: "2026-12-09T09:22:30Z"
-updatedAt: "2026-12-09T09:25:35Z"
+updatedAt: "2026-12-10T02:28:06Z"
 githubIssueUrl: "https://github.com/Shonee/issues-blog/issues/21"
 ---
 

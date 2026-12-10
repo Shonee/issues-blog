@@ -7,7 +7,7 @@ contentType: "guide"
 topics: ["blog"]
 pinned: false
 publishedAt: "2026-03-01T03:10:25Z"
-updatedAt: "2026-12-09T09:25:31Z"
+updatedAt: "2026-12-10T02:28:05Z"
 seriesPath: ["post-16"]
 parentIssueNumber: 16
 githubIssueUrl: "https://github.com/Shonee/issues-blog/issues/20"

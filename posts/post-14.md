@@ -7,7 +7,7 @@ contentType: "hub"
 topics: ["cloudflare"]
 pinned: false
 publishedAt: "2025-12-09T04:53:06Z"
-updatedAt: "2026-12-09T09:24:56Z"
+updatedAt: "2026-12-10T02:27:57Z"
 githubIssueUrl: "https://github.com/Shonee/issues-blog/issues/14"
 ---
 
